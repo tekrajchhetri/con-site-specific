@@ -1,0 +1,35 @@
+attributes:
+- predicate: dlthings:tier
+  schema_type: dlthings:AttributeSpecification
+  value: Collaborators
+- predicate: dlthings:position
+  schema_type: dlthings:AttributeSpecification
+  value: Postdoctoral Associate, Massachusetts Institute of Technology; Founder and Director, CAIR-Nepal
+- predicate: dlthings:github
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/tekrajchhetri
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://tekrajchhetri.com
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: Postdoctoral Associate in the <a href="https://sensein.group">Senseable Intelligence Group</a>
+    at MIT's McGovern Institute for Brain Research, working on knowledge graphs and trustworthy
+    AI for neuroscience. The lead developer of <a href="https://github.com/sensein/brainkb">BrainKB</a>
+    and <a href="https://github.com/sensein/structsense">StructSense</a>; he also founded
+    and directs the <a href="https://cair-nepal.org">Center for AI Research Nepal</a> (CAIR-Nepal).
+description: Postdoctoral Associate in the Senseable Intelligence Group at MIT's McGovern
+  Institute for Brain Research, working on knowledge graphs and trustworthy AI for neuroscience.
+  The lead developer of BrainKB and StructSense; he also founded and directs the Center
+  for AI Research Nepal (CAIR-Nepal).
+family_name: Chhetri
+given_name: Tek Raj
+identifiers:
+- creator: ror:04fa4r544
+  notation: 0000-0002-3905-7878
+  schema_type: xyzri:ORCID
+- creator: rrid:SCR_002630
+  notation: tekrajchhetri
+  schema_type: dlthings:Identifier
+pid: xyzrins:persons/tek-raj-chhetri
+schema_type: xyzri:XYZPerson
